@@ -1,0 +1,665 @@
+    @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Arsenal:wght@400;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Tenor+Sans&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
+
+    .header,
+    .section {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        position: relative;
+        
+    }
+
+
+    .footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 146px;
+        background-color: #E8E5DE;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 7px;
+        padding: 32px 40px;
+        z-index: 100;
+    }
+
+    .footer-icons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .footer-icons div {
+        background-position: center;
+        background-size: contain;
+        cursor: pointer;
+        transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    .footer-bottom {
+        display: flex;
+        justify-content: center;
+        align-items: end;
+        gap: 50px;
+    }
+
+    .header img {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 50px 250px;
+        background-color: #fff;
+        height: 134px;
+    }
+
+
+    .section p {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 180px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 50px 250px;
+        color: white;
+        pointer-events: none;
+        z-index: 2;
+
+    }
+
+    .extra-img {
+        display: none;
+    }
+
+
+    /* ==============================
+       THEME 1: MVC
+    ============================== */
+    body.mvc {
+        background-color: #fff;
+        color: #111;
+
+    }
+
+    body.mvc .header {
+        background-color: white;
+
+    }
+
+
+    /* body.mvc .header img {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 50px 250px;
+        background-color: #fff;
+        height: 134px;
+    } */
+
+    body.mvc .section {
+        flex: none;
+        height: 196px;
+        /* width:1200px; */
+        background: url('../assets/mvc/pattern\ mask\ desktop.png') no-repeat center/cover;
+        background-color: #525151;
+        color: #ffffff;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        padding-left: 20px;
+    }
+
+    body.mvc .section p {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 196px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 50px 250px;
+        color: white;
+        pointer-events: none;
+        z-index: 2;
+        font-family: 'Libre Baskerville', serif;
+        font-weight: 400;
+        font-size: 40px;
+        word-wrap: break-word;
+        line-height: 1.3;
+
+
+    }
+
+
+    body.mvc .footer {
+        background-color: rgba(228, 221, 213, 1);
+    }
+
+
+    /* ==============================
+       THEME 2: SVC
+    ============================== */
+    body.svc {
+        background-color: white;
+        color: #111;
+        font-family: 'Shippori Mincho', serif;
+        font-weight: 400;
+
+    }
+
+    body.svc .header {
+
+        background-color: white;
+
+    }
+
+    
+
+    body.svc .section {
+        position: relative;
+        height: 140px;
+        /* flex: none; */
+        /* height: 116px; */
+        background-color: rgba(228, 221, 213, 1);
+        height: 196px;
+        font-size: 2rem;
+        display: flex;
+        align-items: center;
+        /* padding-left: 20px; */
+        /* padding: 40px 250px; */
+    }
+
+    body.svc .section p {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 196px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 50px 250px;
+        pointer-events: none;
+        z-index: 2;
+        font-family: "Shippori Mincho", serif;
+        font-weight: 400;
+        color: #3A3A3A;
+        line-height: 1.2;
+        font-size: 40px;
+    }
+
+    body.svc .footer {
+        background-color: rgba(228, 221, 213, 1);
+    }
+
+    .svc .extra-img {
+        display: block;
+        width: 100%;
+        height: 60px;
+        background: url('../assets/svc/Frame\ 1.png') no-repeat center/contain;
+        margin-top: -5px;
+    }
+
+
+
+    /* ==============================
+       THEME 3: wVC
+    ============================== */
+    body.wvc {
+        background-color: white;
+        color: #111;
+        font-family: "Playfair Display", serif;
+
+        font-weight: 400;
+
+    }
+
+    body.wvc .header {
+
+        background-color: white;
+
+    }
+
+    body.wvc .section {
+        position: relative;
+        height: 140px;
+        background-color: rgba(186, 217, 201, 1);
+        height: 186px;
+        font-size: 2rem;
+        display: flex;
+        align-items: center;
+    }
+
+    body.wvc .section p {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 186px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 50px 250px;
+        pointer-events: none;
+        z-index: 2;
+        font-family: "Playfair Display", serif;
+        font-weight: 400;
+        line-height: 1.3;
+        color: #51555A;
+        font-size: 40px;
+    }
+
+    body.wvc .footer {
+        background-color: rgba(228, 221, 213, 1);
+    }
+
+
+    .wvc .extra-img {
+        display: block;
+        width: 100%;
+        height: 60px;
+        background: url('../assets/wvc/Frame\ 1\ \(2\).png') no-repeat center/contain;
+        margin-top: -5px;
+    }
+
+
+
+
+    /* ==============================
+       THEME 4: TMVC
+    ============================== */
+    body.tmvc {
+        background-color: #fff;
+        color: #111;
+        font-family: 'Arsenal', sans-serif;
+        font-weight: 400;
+    }
+
+    body.tmvc .header {
+        background-color: white;
+
+    }
+
+    body.tmvc .section {
+        flex: none;
+        height: 150px;
+        background: url('../assets/tmvc/9e6cadcdc5c19eda72c152b3e7acc7e511fc4b31\ \(1\).png') no-repeat center/cover;
+        background-color: rgba(8, 41, 64, 1);
+        color: #ffffff;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        padding-left: 20px;
+    }
+
+    body.tmvc .section p {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 150px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 50px 250px;
+        pointer-events: none;
+        z-index: 2;
+        font-family: 'Arsenal', sans-serif;
+        font-weight: 400;
+        line-height: 1.1;
+        color: white;
+        font-size: 40px;
+    }
+/* 
+    body.wvc .footer {
+        background-color: rgba(228, 221, 213, 1);
+    } */
+
+    body.tmvc .footer {
+        background-color: rgba(228, 221, 213, 1);
+    }
+
+
+
+
+    /* ==============================
+       THEME 5: UNBRANDED
+    ============================== */
+    body.unbranded {
+        background-color: #fff;
+        color: #111;
+        font-family: "Roboto", sans-serif;
+        font-weight: 400;
+    }
+
+    body.unbranded .header {
+        background-color: white;
+
+    }
+
+    body.unbranded .section {
+        flex: none;
+        height: 180px;
+        /* background: url('../assets/unbranded/') no-repeat center/cover; */
+        background-color: rgba(74, 82, 89, 1);
+        color: #ffffff;
+        height: 174px;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        padding-left: 20px;
+    }
+
+    body.unbranded .section p {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 174px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 50px 250px;
+        pointer-events: none;
+        z-index: 2;
+        font-family: "Roboto", sans-serif;
+        font-weight: 400;
+        line-height: 1.1;
+        color: white;
+        font-size: 40px;
+    }
+
+
+    body.unbranded .footer {
+        display: none;
+        background-color: rgba(228, 221, 213, 1);
+    }
+
+
+
+
+    /* ==============================
+       THEME 6: HVC
+    ============================== */
+    body.hvc {
+        background-color: #fff;
+        color: #111;
+        font-family: 'Libre Baskerville', serif;
+        font-weight: 400;
+    }
+
+    body.hvc .header {
+        background-color: white;
+
+    }
+
+    body.hvc .section {
+        flex: none;
+        height: 354px;
+        background: url('../assets/hvc/leaf.png');
+        background-color: rgba(31, 105, 115, 1);
+        color: #ffffff;
+        font-size: 2rem;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        padding-left: 20px;
+        border-bottom-right-radius: 96px;
+        background-size: 40px 40px;
+        /* Each tile smaller */
+        background-repeat: repeat;
+
+    }
+
+    body.hvc .footer {
+        display: none;
+        background-color: rgba(228, 221, 213, 1);
+    }
+
+
+    body.hvc .section p {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        /* beech mein lane ke liye */
+        width: 100%;
+        height: 354px;
+        display: flex;
+        justify-content: center;
+        /* horizontal center */
+        align-items: center;
+        /* vertical center */
+        text-align: center;
+        /* text ko bhi center align karne ke liye */
+        padding: 0;
+        /* agar zarurat ho to padding hata do */
+        pointer-events: none;
+        z-index: 2;
+        font-family: "Tenor Sans", sans-serif;
+        font-weight: 400;
+        color: white;
+        font-size: 44px;
+        line-height: 54px;
+    }
+
+
+
+/* --- MEDIA QUERIES --- */
+
+/* Small devices: max-width 400px */
+@media (max-width: 400px) {
+
+    body.mvc .section {
+        flex: none;
+        height: 196px;
+        width:800px;
+        background: url('../assets/mvc/pattern\ mask\ desktop.png') no-repeat center/cover;
+        background-color: #525151;
+        color: #ffffff;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        padding-left: 20px;
+    }
+
+    body.mvc .section p {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 196px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 50px 250px;
+        color: white;
+        pointer-events: none;
+        z-index: 2;
+        font-family: 'Libre Baskerville', serif;
+        font-weight: 400;
+        font-size: 40px;
+        word-wrap: break-word;
+        line-height: 1.3;
+
+
+    }
+
+    .footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 146px;
+        background-color: #E8E5DE;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 7px;
+        padding: 32px 40px;
+        z-index: 100;
+    }
+
+    .footer-icons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .footer-icons div {
+        background-position: center;
+        background-size: contain;
+        cursor: pointer;
+        transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    .footer-bottom {
+        display: flex;
+        justify-content: center;
+        align-items: end;
+        gap: 50px;
+    }
+
+    .header img {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 50px 250px;
+        background-color: #fff;
+        height: 140px;
+    }
+}
+
+/* Medium devices: 401px to 700px */
+@media (min-width: 401px) and (max-width: 700px) {
+    
+    .footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 146px;
+        background-color: #E8E5DE;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 7px;
+        padding: 32px 40px;
+        z-index: 100;
+    }
+
+    .footer-icons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .footer-icons div {
+        background-position: center;
+        background-size: contain;
+        cursor: pointer;
+        transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    .footer-bottom {
+        display: flex;
+        justify-content: center;
+        align-items: end;
+        gap: 50px;
+    }
+
+    .header img {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 50px 250px;
+        background-color: #fff;
+        height: 140px;
+    }
+}
+
+/* Large devices: 701px to 1000px */
+@media (min-width: 701px) and (max-width: 1000px) {
+    .footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 146px;
+        background-color: #E8E5DE;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 7px;
+        padding: 32px 40px;
+        z-index: 100;
+    }
+
+    .footer-icons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .footer-icons div {
+        background-position: center;
+        background-size: contain;
+        cursor: pointer;
+        transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    .footer-bottom {
+        display: flex;
+        justify-content: center;
+        align-items: end;
+        gap: 50px;
+    }
+
+    .header img {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 50px 250px;
+        background-color: #fff;
+        height: 140px;
+    }
+}

@@ -1,0 +1,681 @@
+@import url("https://fonts.googleapis.com/css2?family=Libre+Baskerville&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Shippori+Mincho&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Arsenal:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Tenor+Sans&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header,
+.section {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 146px;
+  background-color: #e8e5de;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  padding: 32px 40px;
+  z-index: 100;
+}
+
+.footer-icons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-icons div {
+  background-position: center;
+  background-size: contain;
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  gap: 50px;
+}
+
+.header img {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 50px 250px;
+  background-color: #fff;
+  height: 134px;
+}
+
+.section p {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 250px;
+  color: white;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.extra-img {
+  display: none;
+}
+
+/* ==============================
+       THEME 1: MVC
+    ============================== */
+.mvc {
+  background-color: #fff;
+  color: #111;
+}
+
+.mvc .header {
+  background-color: white;
+}
+
+/* body.mvc .header img {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 50px 250px;
+        background-color: #fff;
+        height: 134px;
+    } */
+
+.mvc .section {
+  flex: none;
+  height: 196px;
+  /* width:1200px; */
+  background: url("../assets/mvc/pattern\ mask\ desktop.png") no-repeat
+    center/cover;
+  background-color: #525151;
+  color: #ffffff;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  padding-left: 20px;
+  ;
+}
+/* .mvc .section::before {
+  display: none;
+} */
+  
+
+.mvc .section p {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 196px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 250px;
+  color: white;
+  pointer-events: none;
+  z-index: 2;
+  font-family: "Libre Baskerville", serif;
+  font-weight: 400;
+  font-size: 40px;
+  word-wrap: break-word;
+  line-height: 1.3;
+}
+
+.mvc .footer {
+  background-color: rgba(228, 221, 213, 1);
+}
+
+/* ==============================
+       THEME 2: SVC
+    ============================== */
+.svc {
+  background-color: white;
+  color: #111;
+  font-family: "Shippori Mincho", serif;
+  font-weight: 400;
+}
+
+.svc .header {
+  background-color: white;
+}
+
+.svc .section {
+  position: relative;
+  height: 140px;
+  /* flex: none; */
+  /* height: 116px; */
+  background-color: rgba(228, 221, 213, 1);
+  height: 196px;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  /* padding-left: 20px; */
+  /* padding: 40px 250px; */
+}
+
+.svc .section p {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 196px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 250px;
+  pointer-events: none;
+  z-index: 2;
+  font-family: "Shippori Mincho", serif;
+  font-weight: 400;
+  color: #3a3a3a;
+  line-height: 1.2;
+  font-size: 40px;
+}
+
+.svc .footer {
+  background-color: rgba(228, 221, 213, 1);
+}
+
+.svc .extra-img {
+  display: block;
+  width: 100%;
+  height: 60px;
+  background: url("../assets/svc/Frame\ 1.png") no-repeat center/contain;
+  /* margin-top: -5px; */
+  background-position: center top -5px;
+}
+
+/* ==============================
+       THEME 3: wVC
+    ============================== */
+.wvc {
+  background-color: white;
+  color: #111;
+  font-family: "Playfair Display", serif;
+
+  font-weight: 400;
+}
+
+.wvc .header {
+  background-color: white;
+}
+
+.wvc .section {
+  position: relative;
+  height: 140px;
+  background-color: rgba(186, 217, 201, 1);
+  height: 186px;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+}
+
+.wvc .section p {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 186px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 250px;
+  pointer-events: none;
+  z-index: 2;
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+  line-height: 1.3;
+  color: #51555a;
+  font-size: 40px;
+}
+
+.wvc .footer {
+  background-color: rgba(228, 221, 213, 1);
+}
+
+.wvc .extra-img {
+  display: block;
+  width: 100%;
+  height: 60px;
+  background: url("../assets/wvc/Frame\ 1\ \(2\).png") no-repeat center/contain;
+  background-position: center top;
+}
+
+/* 📱 Mobile devices (max-width: 480px) */
+
+@media (max-width: 480px) {
+  .header img {
+    width: 80%;
+    height: auto;
+    padding: 20px 0;
+    margin: 0 auto;
+    display: block;
+  }
+
+  /* ==============================
+       THEME 1: MVC
+    ============================== */
+
+  .mvc .header {
+    padding: 20px 60px;
+  }
+
+  .mvc .section {
+    position: relative;
+    background-color: #525151; /* fallback color */
+    padding: 20px;
+    color: white;
+    overflow: hidden; /* so pseudo stays inside */
+  }
+
+  .mvc .section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("../assets/mvc/vector.png") no-repeat right center;
+
+    opacity: 0.2;
+    z-index: 0; /* behind the text */
+  }
+
+  .mvc .section p {
+    position: relative;
+    height: auto;
+    font-size: 22px;
+    padding: 50px 5%;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.4;
+    z-index: 1;
+  }
+
+  /* ==============================
+       THEME 2: SVC
+    ============================== */
+  .svc .header {
+    padding: 20px 60px;
+  }
+  .svc .section {
+    height: auto;
+    background-color: rgba(228, 221, 213, 1);
+    padding: 0px 0px;
+  }
+  .svc .section p {
+    position: relative;
+    height: auto;
+    font-size: 22px;
+    padding: 30px 5%;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.4;
+  }
+
+  .svc .extra-img {
+    display: block;
+    width: 100%;
+    height: 60px;
+    background: url("../assets/svc/Frame\ 1.png") no-repeat center/contain;
+    background-position: center top;
+    /* margin-top: -24px; */
+  }
+
+  /* ==============================
+       THEME 3: wVC
+    ============================== */
+
+  footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 146px;
+    background-color: #e8e5de;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    padding: 32px 40px;
+    z-index: 100;
+  }
+
+  .footer-icons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .footer-icons div {
+    background-position: center;
+    background-size: contain;
+    cursor: pointer;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 50px;
+  }
+}
+@media (max-width: 768px) {
+  .header img {
+    width: 55%;
+    height: auto;
+    padding: 25px 0;
+    margin: 0 auto;
+  }
+
+  /* ==============================
+       THEME 1: MVC
+    ============================== */
+
+  .mvc .section {
+    position: relative;
+    background: none;
+    background-color: #525151; /* fallback color */
+    padding: 20px;
+    color: white;
+    overflow: hidden; /* so pseudo stays inside */
+  }
+
+  .mvc .section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("../assets/mvc/vector.png") no-repeat right center;
+    opacity: 0.4;
+    z-index: 0; /* behind the text */
+  
+  }
+
+  .mvc .section p {
+    position: relative;
+    z-index: 1; /* keep text above image */
+    font-size: 24px;
+    text-align: center;
+    padding: 40px 8%;
+    line-height: 1.3;
+  }
+
+  /* ==============================
+       THEME 2: SVC
+    ============================== */
+  .svc .header {
+    padding: 20px 80px;
+  }
+  .svc .section {
+    height: auto;
+    background-color: rgba(228, 221, 213, 1);
+    padding: 0px 0px;
+  }
+  .svc .section p {
+    position: relative;
+    height: auto;
+    font-size: 28px;
+    padding: 30px 8%;
+    line-height: 1.3;
+  }
+
+  .svc .extra-img {
+    display: block;
+    width: 100%;
+    height: 60px;
+    background: url("../assets/svc/Frame\ 1.png") no-repeat center/contain;
+    background-position: center top;
+    /* margin-top: -24px; */
+  }
+
+  /* =============================
+       THEME 3: wVC
+    ============================== */
+
+  .wvc .header {
+    padding: 20px 60px;
+  }
+  .wvc .section {
+    position: relative;
+    height: 140px;
+    background-color: rgba(186, 217, 201, 1);
+    height: 156px;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+  }
+
+  .wvc .section p {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 156px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30px 20%;
+    pointer-events: none;
+    z-index: 2;
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #51555a;
+    font-size: 20px;
+  }
+  .wvc .extra-img {
+    display: block;
+    width: 100%;
+    height: 60px;
+    background: url("../assets/wvc/Frame\ 1\ \(2\).png") no-repeat
+      center/contain;
+    background-position: center top;
+  }
+
+  footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 146px;
+    background-color: #e8e5de;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    padding: 32px 40px;
+    z-index: 100;
+  }
+
+  .footer-icons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .footer-icons div {
+    background-position: center;
+    background-size: contain;
+    cursor: pointer;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 50px;
+  }
+}
+@media (max-width: 1024px) {
+  .header img {
+    width: 55%;
+    height: auto;
+    padding: 25px 0;
+    margin: 0 auto;
+  }
+
+  /* ==============================
+       THEME 1: MVC
+    ============================== */
+
+  .mvc .section {
+    position: relative;
+    background-color: #525151; /* fallback color */
+    padding: 20px;
+    color: white;
+    overflow: hidden; /* so pseudo stays inside */
+  }
+
+  .mvc .section {
+    flex: none;
+    height: 196px;
+    /* width:1200px; */
+    background: url("../assets/mvc/pattern\ mask\ desktop.png") no-repeat right
+      center/cover;
+    background-color: #525151;
+    color: #ffffff;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+  }
+
+  .mvc .section p {
+    font-size: 28px;
+    padding: 40px 8%;
+    line-height: 1.3;
+  }
+
+  /* ==============================
+       THEME 2: SVC
+    ============================== */
+  .svc .header {
+    padding: 20px 80px;
+  }
+  .svc .section {
+    height: auto;
+    background-color: rgba(228, 221, 213, 1);
+    padding: 0px 0px;
+  }
+  .svc .section p {
+    position: relative;
+    height: auto;
+    font-size: 28px;
+    padding: 30px 8%;
+    line-height: 1.3;
+  }
+
+  .svc .extra-img {
+    display: block;
+    width: 100%;
+    height: 60px;
+    background: url("../assets/svc/Frame\ 1.png") no-repeat center/contain;
+    background-position: center top;
+    /* margin-top: -24px; */
+  }
+
+  /* ==============================
+       THEME 3: wVC
+    ============================== */
+
+     .wvc .section p {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 156px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 12%;
+    pointer-events: none;
+    z-index: 2;
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #51555a;
+    font-size: 30px;
+  }
+  footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 146px;
+    background-color: #e8e5de;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    padding: 32px 40px;
+    z-index: 100;
+  }
+
+  .footer-icons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .footer-icons div {
+    background-position: center;
+    background-size: contain;
+    cursor: pointer;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 50px;
+  }
+}
